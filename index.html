@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Empowered by Krissy — Luxury hair, hand-poured candles, energy bracelets, and crystals." />
+  <title>Empowered | Beauty, Candles, Bracelets &amp; Aura by Krissy</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Zebra Accent Top Ribbon -->
+  <div class="zebra-ribbon" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-lockup">
+        <span class="brand-kicker">Curated by Krissy</span>
+        <h1 class="animated-brand">Empowered</h1>
+        <p class="brand-sub">Hair &bull; Hand-Poured Candles &bull; Energy Bracelets &bull; Crystals</p>
+      </div>
+
+      <button class="bag-pill" id="open-bag-btn" type="button" aria-label="View Order Bag">
+        Order Bag (<span id="bag-count">0</span>)
+      </button>
+    </div>
+
+    <!-- Primary Interactive Page Tabs -->
+    <nav class="tab-nav" aria-label="Main Store Navigation">
+      <div class="container tab-list" role="tablist">
+        <button class="tab-btn active" role="tab" aria-selected="true" data-tab="shop">Shop</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="crystals">Crystals (Soon)</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="about">About Us</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="policies">Policies</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="contact">Contact</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <!-- TAB 1: SHOP -->
+    <section id="tab-shop" class="tab-panel active" role="tabpanel">
+      <div class="panel-header">
+        <div>
+          <h2>Featured Collection</h2>
+          <p>Sample catalog &amp; pricing — tap any item to add it to your custom order request.</p>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filter Products">
+          <button class="filter-btn active" data-category="All" type="button">All</button>
+          <button class="filter-btn" data-category="Hair" type="button">Hair</button>
+          <button class="filter-btn" data-category="Candles" type="button">Candles</button>
+          <button class="filter-btn" data-category="Bracelets" type="button">Bracelets</button>
+        </div>
+      </div>
+
+      <div id="product-grid" class="product-grid"></div>
+    </section>
+
+    <!-- TAB 2: CRYSTALS & STONES (RESTOCK WAITLIST) -->
+    <section id="tab-crystals" class="tab-panel" role="tabpanel" hidden>
+      <div class="zebra-card-frame">
+        <div class="glass-card">
+          <span class="status-pill">Next Drop &bull; Sourcing Authentic Stones</span>
+          <h2>The Crystal &amp; Stone Vault</h2>
+          <p class="lead-text">
+            Our crystal necklaces sold out completely! Because authentic, ethically sourced stones take time and investment to curate properly, we are building our next high-vibration restock. Tap any stone below to join Krissy’s priority VIP restock list.
+          </p>
+          <div id="crystal-grid" class="crystal-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: ABOUT US -->
+    <section id="tab-about" class="tab-panel" role="tabpanel" hidden>
+      <div class="zebra-card-frame">
+        <div class="glass-card">
+          <span class="status-pill">Our Story</span>
+          <h2>Stepping Into Your Power</h2>
+          <p class="lead-text">
+            <strong>Empowered</strong> was created by Krissy around one simple belief: how you show up in the world starts with how you care for your crown, your space, and your energy.
+          </p>
+          <div class="about-grid">
+            <div class="about-block">
+              <h3>Crown &amp; Beauty</h3>
+              <p>From sleek hair essentials to statement wristwear, every piece is chosen to help you walk into every room feeling confident and put-together.</p>
+            </div>
+            <div class="about-block">
+              <h3>Scent &amp; Intention</h3>
+              <p>Our hand-poured candles and upcoming natural crystal collections bring calm, warmth, and main-character energy to your daily reset.</p>
+            </div>
+            <div class="about-block">
+              <h3>Built From Resilience</h3>
+              <p>Born out of a season of fresh starts, new spaces, and rebuilding from the ground up, Empowered is a reminder that your next chapter is always your strongest.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: STORE POLICIES -->
+    <section id="tab-policies" class="tab-panel" role="tabpanel" hidden>
+      <div class="zebra-card-frame">
+        <div class="glass-card">
+          <span class="status-pill">Transparency &amp; Care</span>
+          <h2>Store Policies &amp; Product Care</h2>
+          <div class="policy-list">
+            <div class="policy-item">
+              <h3>Processing &amp; Shipping</h3>
+              <p>In-stock candles and bracelets ship within <strong>2–4 business days</strong>. Custom bracelet sizing or bundle requests take <strong>3–5 business days</strong>. Tracking is sent as soon as your order drops.</p>
+            </div>
+            <div class="policy-item">
+              <h3>Returns &amp; Hygiene Policy</h3>
+              <p>For hygiene and safety reasons, <strong>all hair products, worn bracelets, and lit candles are final sale</strong>. If an item arrives damaged in transit, contact us within 48 hours with a photo for a replacement or store credit.</p>
+            </div>
+            <div class="policy-item">
+              <h3>Candle Burn Safety</h3>
+              <p>Trim your wick to <strong>1/4 inch</strong> before every burn. On your first light, allow the wax to melt all the way to the edges (2–3 hours) to prevent tunneling. Never leave a burning candle unattended.</p>
+            </div>
+            <div class="policy-item">
+              <h3>Bracelet &amp; Stone Care</h3>
+              <p>Slide stretch bracelets gently over your wrist rather than pulling, and keep natural stones away from harsh perfumes or prolonged water exposure to preserve their shine.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 5: CONTACT & ORDER REQUEST -->
+    <section id="tab-contact" class="tab-panel" role="tabpanel" hidden>
+      <div class="zebra-card-frame">
+        <div class="glass-card">
+          <span class="status-pill">Direct Inquiry</span>
+          <h2>Place an Order or Ask Krissy</h2>
+          <p class="lead-text">
+            Add items from the <strong>Shop</strong> tab to auto-fill your order request below, or send a custom message about hair bundles, scent drops, or crystal restocks.
+          </p>
+
+          <form id="contact-form" class="contact-form">
+            <div class="form-group">
+              <label for="customer-name">Your Name</label>
+              <input type="text" id="customer-name" placeholder="Enter your name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="customer-contact">Email or Instagram Handle</label>
+              <input type="text" id="customer-contact" placeholder="you@email.com or @yourhandle" required />
+            </div>
+
+            <div class="form-group">
+              <label for="order-notes">Selected Items &amp; Custom Notes</label>
+              <textarea id="order-notes" rows="4" placeholder="Tell Krissy what you're interested in (e.g., Vanilla Velvet Candle, Rose Quartz waitlist, wrist size)..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary">Send Request to Empowered ✨</button>
+          </form>
+          <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Slide-Over Order Bag Drawer -->
+  <aside id="bag-drawer" class="bag-drawer" aria-hidden="true" aria-label="Your Order Bag">
+    <div class="bag-drawer-inner">
+      <div class="bag-header">
+        <h3>Your Order Bag</h3>
+        <button id="close-bag-btn" class="close-btn" type="button" aria-label="Close Bag">&times;</button>
+      </div>
+      <div id="bag-items" class="bag-items"></div>
+      <div class="bag-footer">
+        <div class="bag-total-row">
+          <span>Estimated Total:</span>
+          <strong id="bag-total">$0.00</strong>
+        </div>
+        <button id="checkout-inquiry-btn" class="btn-primary full-width" type="button">
+          Send Order to Contact Tab &rarr;
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 <strong>Empowered</strong> by Krissy &bull; Designed by Codename:Chaotix</p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
