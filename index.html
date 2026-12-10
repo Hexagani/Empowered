@@ -3,190 +3,990 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Empowered by Krissy — Luxury hair, hand-poured candles, energy bracelets, and crystals." />
-  <title>Empowered | Beauty, Candles, Bracelets &amp; Aura by Krissy</title>
-  <link rel="stylesheet" href="style.css" />
+  <title>Erica Sanford | Marketing, Brand &amp; Visual Systems Portfolio</title>
+  <style>
+    :root {
+      --bg: #0f0d15;
+      --surface: #181424;
+      --surface-elevated: #211c32;
+      --border: #2f2847;
+      --purple: #7c3aed;
+      --purple-light: #a78bfa;
+      --purple-deep: #5b3e96;
+      --crimson: #c81d4e;
+      --text: #f3f1f8;
+      --text-muted: #b6afc9;
+      --accent-glow: rgba(124, 58, 237, 0.22);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--purple-light);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    a:hover {
+      color: #ffffff;
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header / Hero */
+    header {
+      padding: 64px 0 48px;
+      border-bottom: 1px solid var(--border);
+      background: radial-gradient(circle at top right, var(--accent-glow), transparent 55%);
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(124, 58, 237, 0.16);
+      border: 1px solid rgba(167, 139, 250, 0.35);
+      color: var(--purple-light);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: clamp(2.1rem, 4.5vw, 3rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      margin-bottom: 12px;
+    }
+
+    .subtitle {
+      font-size: 1.08rem;
+      color: var(--text-muted);
+      max-width: 760px;
+      margin-bottom: 24px;
+    }
+
+    .hero-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      touch-action: manipulation;
+      transition: transform 0.15s ease, background-color 0.2s ease, border-color 0.2s ease;
+      cursor: pointer;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background-color: var(--purple);
+      color: #ffffff;
+      border: 1px solid var(--purple);
+    }
+
+    .btn-primary:hover {
+      background-color: #6d28d9;
+      color: #ffffff;
+    }
+
+    .btn-secondary {
+      background-color: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--purple-light);
+      background-color: var(--surface-elevated);
+    }
+
+    /* Section Headings */
+    main {
+      padding: 52px 0 72px;
+    }
+
+    .section-label {
+      color: var(--purple-light);
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 6px;
+    }
+
+    .section-title {
+      font-size: 1.65rem;
+      font-weight: 700;
+      margin-bottom: 32px;
+    }
+
+    /* Project Cards */
+    .projects-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+
+    .project-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1.05fr 1.15fr;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+    }
+
+    @media (max-width: 860px) {
+      .project-card {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .project-media {
+      background: var(--surface-elevated);
+      border-right: 1px solid var(--border);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 16px;
+      min-height: 300px;
+    }
+
+    @media (max-width: 860px) {
+      .project-media {
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+      }
+    }
+
+    .project-media img {
+      width: 100%;
+      max-height: 340px;
+      object-fit: contain;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+    }
+
+    .media-pair {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      width: 100%;
+    }
+
+    .media-pair img {
+      width: 100%;
+      max-height: none;
+      height: auto;
+      object-fit: contain;
+    }
+
+    /* Visual Artifact 0: Empowered Performance Campaign Preview */
+    .campaign-artifact {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .ad-mini-preview {
+      border-radius: 14px;
+      padding: 20px;
+      background: linear-gradient(145deg, #c81d4e 0%, #6d1b7b 55%, #2b0f4c 100%);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #ffffff;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    .ad-mini-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+
+    .ad-mini-brand {
+      font-weight: 900;
+      font-size: 0.95rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .ad-mini-badge {
+      background: rgba(255, 255, 255, 0.18);
+      font-size: 0.66rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .ad-mini-preview h4 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 6px;
+    }
+
+    .ad-mini-preview p {
+      font-size: 0.82rem;
+      color: #fce7f3;
+      margin-bottom: 14px;
+    }
+
+    .ad-mini-cta {
+      display: inline-block;
+      background: #ffffff;
+      color: #5b1468;
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 7px 14px;
+      border-radius: 8px;
+    }
+
+    .funnel-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .funnel-step {
+      background: #13101c;
+      border: 1px solid #352c52;
+      border-radius: 10px;
+      padding: 10px 10px;
+      text-align: center;
+    }
+
+    .funnel-step strong {
+      display: block;
+      font-size: 0.76rem;
+      color: #ff8fb1;
+      margin-bottom: 2px;
+    }
+
+    .funnel-step span {
+      font-size: 0.71rem;
+      color: #d0c9e2;
+    }
+
+    /* Visual Artifact 1: Visual How-To Guide */
+    .guide-artifact {
+      width: 100%;
+      background: #faf9fc;
+      color: #1c1926;
+      border-radius: 12px;
+      padding: 18px;
+      border: 1px solid #dfd8f0;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+    }
+
+    .guide-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #ede9fe;
+      padding-bottom: 10px;
+      margin-bottom: 14px;
+    }
+
+    .guide-header span.guide-tag {
+      background: #5b3e96;
+      color: #ffffff;
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .guide-header strong {
+      font-size: 0.92rem;
+      color: #2e1d52;
+    }
+
+    .guide-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .guide-step {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      background: #ffffff;
+      border: 1px solid #e5e0f2;
+      border-radius: 8px;
+      padding: 10px 12px;
+    }
+
+    .step-num {
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #7c3aed;
+      color: #ffffff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2px;
+    }
+
+    .step-text strong {
+      display: block;
+      font-size: 0.85rem;
+      color: #1f1635;
+      margin-bottom: 2px;
+    }
+
+    .step-text p {
+      font-size: 0.78rem;
+      color: #4f4666;
+      margin: 0;
+      line-height: 1.4;
+    }
+
+    /* Visual Artifact 2: Brand System & Template Specimen */
+    .brand-specimen {
+      width: 100%;
+      background: #13101c;
+      border: 1px solid #352c52;
+      border-radius: 12px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .specimen-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+
+    .swatch {
+      border-radius: 8px;
+      padding: 10px 8px;
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-align: center;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .type-sample {
+      background: #1d182b;
+      border-radius: 8px;
+      padding: 12px 14px;
+      border-left: 3px solid #7c3aed;
+    }
+
+    .type-sample .kicker {
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #a78bfa;
+      font-weight: 700;
+    }
+
+    .type-sample .headline {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: #ffffff;
+      margin: 2px 0;
+    }
+
+    .type-sample .micro {
+      font-size: 0.78rem;
+      color: #b6afc9;
+    }
+
+    /* Visual Artifact 3: Mini Pitch Deck Viewer */
+    .deck-viewer {
+      width: 100%;
+      background: #13101c;
+      border: 1px solid #352c52;
+      border-radius: 12px;
+      padding: 18px;
+    }
+
+    .slide-canvas {
+      background: linear-gradient(135deg, #24193d 0%, #161224 100%);
+      border: 1px solid #43346b;
+      border-radius: 10px;
+      padding: 20px;
+      min-height: 175px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .slide-pill {
+      display: inline-block;
+      width: fit-content;
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      background: rgba(167, 139, 250, 0.18);
+      color: #c4b5fd;
+      padding: 3px 9px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .slide-canvas h4 {
+      font-size: 1.05rem;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+
+    .slide-canvas p {
+      font-size: 0.82rem;
+      color: #d0c9e2;
+      margin: 0;
+      line-height: 1.45;
+    }
+
+    .slide-metric {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid rgba(167, 139, 250, 0.22);
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.75rem;
+      color: #a78bfa;
+      font-weight: 600;
+    }
+
+    .deck-controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .deck-dots {
+      display: flex;
+      gap: 6px;
+    }
+
+    .deck-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #3d335c;
+      border: none;
+      cursor: pointer;
+    }
+
+    .deck-dot.active {
+      background: #a78bfa;
+      width: 20px;
+      border-radius: 999px;
+    }
+
+    .deck-nav-btns {
+      display: flex;
+      gap: 8px;
+    }
+
+    .deck-btn {
+      background: #211c32;
+      color: #f3f1f8;
+      border: 1px solid #3d335c;
+      border-radius: 6px;
+      padding: 4px 10px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .deck-btn:hover {
+      border-color: #a78bfa;
+    }
+
+    .project-placeholder {
+      width: 100%;
+      padding: 24px 18px;
+      border: 1.5px dashed rgba(167, 139, 250, 0.45);
+      border-radius: 12px;
+      text-align: center;
+      background: rgba(124, 58, 237, 0.06);
+    }
+
+    .project-placeholder strong {
+      display: block;
+      color: var(--purple-light);
+      font-size: 0.92rem;
+      margin-bottom: 4px;
+    }
+
+    .project-placeholder span {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .project-body {
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .project-kicker {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--purple-light);
+      margin-bottom: 6px;
+    }
+
+    .project-body h3 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: #ffffff;
+    }
+
+    .project-body p {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      margin-bottom: 14px;
+    }
+
+    .case-details {
+      list-style: none;
+      margin-bottom: 20px;
+    }
+
+    .case-details li {
+      font-size: 0.89rem;
+      color: var(--text);
+      padding-left: 16px;
+      position: relative;
+      margin-bottom: 8px;
+    }
+
+    .case-details li::before {
+      content: "•";
+      color: var(--purple-light);
+      font-weight: 700;
+      position: absolute;
+      left: 0;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .tag {
+      background: rgba(124, 58, 237, 0.14);
+      color: var(--purple-light);
+      border: 1px solid rgba(167, 139, 250, 0.25);
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 0 48px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+  </style>
 </head>
 <body>
 
-  <!-- Zebra Accent Top Ribbon -->
-  <div class="zebra-ribbon" aria-hidden="true"></div>
-
-  <header class="site-header">
-    <div class="container header-inner">
-      <div class="brand-lockup">
-        <span class="brand-kicker">Curated by Krissy</span>
-        <h1 class="animated-brand">Empowered</h1>
-        <p class="brand-sub">Hair &bull; Hand-Poured Candles &bull; Energy Bracelets &bull; Crystals</p>
+  <header>
+    <div class="container">
+      <div class="badge">Performance Marketing &bull; Brand Systems &bull; Web &amp; Motion</div>
+      <h1>Erica Sanford</h1>
+      <p class="subtitle">
+        Marketing &amp; Brand Designer building scroll-stopping Meta ad creative, responsive email systems, visual communication guides, and high-converting web experiences for consumer and small-business brands.
+      </p>
+      <div class="hero-links">
+        <a class="btn btn-primary" href="#case-studies">Explore Case Studies &darr;</a>
+        <a class="btn btn-secondary" href="https://www.linkedin.com/in/erica-sanford-master-of-games14/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-secondary" href="https://github.com/hexagani" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn-secondary" href="mailto:esanford1412@gmail.com">esanford1412@gmail.com</a>
       </div>
-
-      <button class="bag-pill" id="open-bag-btn" type="button" aria-label="View Order Bag">
-        Order Bag (<span id="bag-count">0</span>)
-      </button>
     </div>
-
-    <!-- Primary Interactive Page Tabs -->
-    <nav class="tab-nav" aria-label="Main Store Navigation">
-      <div class="container tab-list" role="tablist">
-        <button class="tab-btn active" role="tab" aria-selected="true" data-tab="shop">Shop</button>
-        <button class="tab-btn" role="tab" aria-selected="false" data-tab="crystals">Crystals (Soon)</button>
-        <button class="tab-btn" role="tab" aria-selected="false" data-tab="about">About Us</button>
-        <button class="tab-btn" role="tab" aria-selected="false" data-tab="policies">Policies</button>
-        <button class="tab-btn" role="tab" aria-selected="false" data-tab="contact">Contact</button>
-      </div>
-    </nav>
   </header>
 
-  <main class="container">
+  <main id="case-studies" class="container">
+    <div class="section-label">Selected Work</div>
+    <h2 class="section-title">Performance Campaigns, Brand Systems &amp; Interactive Web Builds</h2>
 
-    <!-- TAB 1: SHOP -->
-    <section id="tab-shop" class="tab-panel active" role="tabpanel">
-      <div class="panel-header">
-        <div>
-          <h2>Featured Collection</h2>
-          <p>Sample catalog &amp; pricing — tap any item to add it to your custom order request.</p>
-        </div>
-        <div class="filter-bar" role="group" aria-label="Filter Products">
-          <button class="filter-btn active" data-category="All" type="button">All</button>
-          <button class="filter-btn" data-category="Hair" type="button">Hair</button>
-          <button class="filter-btn" data-category="Candles" type="button">Candles</button>
-          <button class="filter-btn" data-category="Bracelets" type="button">Bracelets</button>
-        </div>
-      </div>
+    <div class="projects-grid">
 
-      <div id="product-grid" class="product-grid"></div>
-    </section>
-
-    <!-- TAB 2: CRYSTALS & STONES (RESTOCK WAITLIST) -->
-    <section id="tab-crystals" class="tab-panel" role="tabpanel" hidden>
-      <div class="zebra-card-frame">
-        <div class="glass-card">
-          <span class="status-pill">Next Drop &bull; Sourcing Authentic Stones</span>
-          <h2>The Crystal &amp; Stone Vault</h2>
-          <p class="lead-text">
-            Our crystal necklaces sold out completely! Because authentic, ethically sourced stones take time and investment to curate properly, we are building our next high-vibration restock. Tap any stone below to join Krissy’s priority VIP restock list.
-          </p>
-          <div id="crystal-grid" class="crystal-grid"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- TAB 3: ABOUT US -->
-    <section id="tab-about" class="tab-panel" role="tabpanel" hidden>
-      <div class="zebra-card-frame">
-        <div class="glass-card">
-          <span class="status-pill">Our Story</span>
-          <h2>Stepping Into Your Power</h2>
-          <p class="lead-text">
-            <strong>Empowered</strong> was created by Krissy around one simple belief: how you show up in the world starts with how you care for your crown, your space, and your energy.
-          </p>
-          <div class="about-grid">
-            <div class="about-block">
-              <h3>Crown &amp; Beauty</h3>
-              <p>From sleek hair essentials to statement wristwear, every piece is chosen to help you walk into every room feeling confident and put-together.</p>
+      <!-- PROJECT 01: EMPOWERED MULTI-CHANNEL PERFORMANCE CAMPAIGN -->
+      <article class="project-card">
+        <div class="project-media">
+          <div class="campaign-artifact">
+            <div class="ad-mini-preview">
+              <div class="ad-mini-top">
+                <span class="ad-mini-brand">Empowered</span>
+                <span class="ad-mini-badge">Meta 4:5 + 9:16 + Motion</span>
+              </div>
+              <h4>Good Energy, Delivered to Your Door.</h4>
+              <p>Hand-poured candles, rose quartz &amp; amethyst bracelets, and everyday hair essentials crafted for daily self-care rituals.</p>
+              <span class="ad-mini-cta">Shop the Collection &rarr;</span>
             </div>
-            <div class="about-block">
-              <h3>Scent &amp; Intention</h3>
-              <p>Our hand-poured candles and upcoming natural crystal collections bring calm, warmth, and main-character energy to your daily reset.</p>
-            </div>
-            <div class="about-block">
-              <h3>Built From Resilience</h3>
-              <p>Born out of a season of fresh starts, new spaces, and rebuilding from the ground up, Empowered is a reminder that your next chapter is always your strongest.</p>
+            <div class="funnel-strip">
+              <div class="funnel-step">
+                <strong>01 &bull; Meta Ads</strong>
+                <span>4:5 Feed, 9:16 Story &amp; 8s Motion</span>
+              </div>
+              <div class="funnel-step">
+                <strong>02 &bull; Email</strong>
+                <span>600px Desktop &amp; 375px Stack</span>
+              </div>
+              <div class="funnel-step">
+                <strong>03 &bull; Web</strong>
+                <span>Live Tabbed Storefront</span>
+              </div>
             </div>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- TAB 4: STORE POLICIES -->
-    <section id="tab-policies" class="tab-panel" role="tabpanel" hidden>
-      <div class="zebra-card-frame">
-        <div class="glass-card">
-          <span class="status-pill">Transparency &amp; Care</span>
-          <h2>Store Policies &amp; Product Care</h2>
-          <div class="policy-list">
-            <div class="policy-item">
-              <h3>Processing &amp; Shipping</h3>
-              <p>In-stock candles and bracelets ship within <strong>2–4 business days</strong>. Custom bracelet sizing or bundle requests take <strong>3–5 business days</strong>. Tracking is sent as soon as your order drops.</p>
+        <div class="project-body">
+          <div>
+            <div class="project-kicker">01 &bull; Multi-Channel Performance Campaign (Meta Ads, Email &amp; Web)</div>
+            <h3>Empowered: Full-Funnel Ad, Email &amp; Landing Page System</h3>
+            <p>
+              End-to-end digital campaign and live website built for Krissy's small business (<strong>Empowered</strong>)—unifying Meta acquisition creative, responsive promotional emails, and a mobile-first storefront around one bold red-and-purple visual system.
+            </p>
+            <ul class="case-details">
+              <li><strong>Meta Ad Suite (Static &amp; Motion):</strong> Designed 4:5 feed ads, 9:16 safe-zone story cards, and an 8-second kinetic Reel storyboard engineered with thumb-stopping hooks and clear CTA hierarchy.</li>
+              <li><strong>Responsive Email Architecture:</strong> Built a scannable 600px/375px promotional email system featuring a 3-column product grid that collapses cleanly to single-column mobile cards plus a quick stone-benefits legend.</li>
+              <li><strong>Connected Web Experience:</strong> Coded and deployed the live multi-tab storefront on GitHub Pages so shoppers move seamlessly from social ad to product browsing.</li>
+            </ul>
+          </div>
+          <div>
+            <div class="tags">
+              <span class="tag">Meta Ads (4:5 &amp; 9:16)</span>
+              <span class="tag">Responsive Email</span>
+              <span class="tag">CapCut &amp; Motion</span>
+              <span class="tag">Figma &amp; HTML/CSS</span>
             </div>
-            <div class="policy-item">
-              <h3>Returns &amp; Hygiene Policy</h3>
-              <p>For hygiene and safety reasons, <strong>all hair products, worn bracelets, and lit candles are final sale</strong>. If an item arrives damaged in transit, contact us within 48 hours with a photo for a replacement or store credit.</p>
-            </div>
-            <div class="policy-item">
-              <h3>Candle Burn Safety</h3>
-              <p>Trim your wick to <strong>1/4 inch</strong> before every burn. On your first light, allow the wax to melt all the way to the edges (2–3 hours) to prevent tunneling. Never leave a burning candle unattended.</p>
-            </div>
-            <div class="policy-item">
-              <h3>Bracelet &amp; Stone Care</h3>
-              <p>Slide stretch bracelets gently over your wrist rather than pulling, and keep natural stones away from harsh perfumes or prolonged water exposure to preserve their shine.</p>
+            <div class="btn-row">
+              <a class="btn btn-primary" href="empowered-campaign.html" target="_blank" rel="noopener">View Ad &amp; Email Specimens &rarr;</a>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </article>
 
-    <!-- TAB 5: CONTACT & ORDER REQUEST -->
-    <section id="tab-contact" class="tab-panel" role="tabpanel" hidden>
-      <div class="zebra-card-frame">
-        <div class="glass-card">
-          <span class="status-pill">Direct Inquiry</span>
-          <h2>Place an Order or Ask Krissy</h2>
-          <p class="lead-text">
-            Add items from the <strong>Shop</strong> tab to auto-fill your order request below, or send a custom message about hair bundles, scent drops, or crystal restocks.
-          </p>
-
-          <form id="contact-form" class="contact-form">
-            <div class="form-group">
-              <label for="customer-name">Your Name</label>
-              <input type="text" id="customer-name" placeholder="Enter your name" required />
-            </div>
-
-            <div class="form-group">
-              <label for="customer-contact">Email or Instagram Handle</label>
-              <input type="text" id="customer-contact" placeholder="you@email.com or @yourhandle" required />
-            </div>
-
-            <div class="form-group">
-              <label for="order-notes">Selected Items &amp; Custom Notes</label>
-              <textarea id="order-notes" rows="4" placeholder="Tell Krissy what you're interested in (e.g., Vanilla Velvet Candle, Rose Quartz waitlist, wrist size)..."></textarea>
-            </div>
-
-            <button type="submit" class="btn-primary">Send Request to Empowered ✨</button>
-          </form>
-          <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+      <!-- PROJECT 02: LOW-TEXT ILLUSTRATION & REWARD SYSTEM -->
+      <article class="project-card">
+        <div class="project-media">
+          <div class="media-pair">
+            <img src="images/token-board.jpg" alt="Cookie Jar Token Collection Board" onerror="this.style.display='none'; document.getElementById('token-fallback').style.display='block';" />
+            <img src="images/character-tokens.jpg" alt="30 Custom Character & Prop Reward Tokens" onerror="this.style.display='none'; document.getElementById('token-fallback').style.display='block';" />
+          </div>
+          <div id="token-fallback" class="project-placeholder" style="display:none;">
+            <strong>Cookie Jar Token Board &amp; 30-Piece Token Library</strong>
+            <span>Save your board and token images in an <code>images/</code> folder as <code>token-board.jpg</code> and <code>character-tokens.jpg</code>.</span>
+          </div>
         </div>
-      </div>
-    </section>
+        <div class="project-body">
+          <div>
+            <div class="project-kicker">02 &bull; Illustration Systems &amp; Gamified Visual Design</div>
+            <h3>Visual Token Economy &amp; Reward Collection System</h3>
+            <p>
+              A friendly, low-text visual progress board and 30-piece modular token library designed to help early learners (ages 3&ndash;5) track milestones and celebrate progress without heavy text instructions.
+            </p>
+            <ul class="case-details">
+              <li><strong>Spatial Progress Tracker:</strong> Designed a central 20-slot Cookie Jar progress board (<code>1&ndash;20</code>) sized to physical circular cutouts for immediate, tangible milestone feedback.</li>
+              <li><strong>Color-Coded Tier Hierarchy:</strong> Built 12 distinct reward cards (1-token quick wins to 10-token goals) pairing custom spot illustrations with bold numeric badges for instant scannability.</li>
+              <li><strong>Modular Asset Library:</strong> Produced a matching 30-tile grid of beveled character and prop tokens with varied color accents to keep repeat sessions engaging.</li>
+            </ul>
+          </div>
+          <div>
+            <div class="tags">
+              <span class="tag">Adobe Illustrator</span>
+              <span class="tag">Illustration Systems</span>
+              <span class="tag">Visual Hierarchy</span>
+              <span class="tag">Asset Libraries</span>
+            </div>
+          </div>
+        </div>
+      </article>
 
+      <!-- PROJECT 03: STEP-BY-STEP VISUAL HOW-TO GUIDES -->
+      <article class="project-card">
+        <div class="project-media">
+          <div class="guide-artifact" aria-label="Sample Visual Step-by-Step User Guide">
+            <div class="guide-header">
+              <strong>Quick-Start Visual Guide</strong>
+              <span class="guide-tag">3-Step Comprehension System</span>
+            </div>
+            <div class="guide-steps">
+              <div class="guide-step">
+                <div class="step-num">1</div>
+                <div class="step-text">
+                  <strong>Check Your Available Balance First</strong>
+                  <p>Open your account dashboard to view real-time eligible funds before adding items to your cart.</p>
+                </div>
+              </div>
+              <div class="guide-step">
+                <div class="step-num">2</div>
+                <div class="step-text">
+                  <strong>Spot Approved Badges While You Shop</strong>
+                  <p>Look for clear color-coded eligibility tags on everyday staples so there are zero surprises at checkout.</p>
+                </div>
+              </div>
+              <div class="guide-step">
+                <div class="step-num">3</div>
+                <div class="step-text">
+                  <strong>Confirm &amp; Track Your Savings Receipt</strong>
+                  <p>Review your itemized split-payment summary and save your digital receipt in one tap.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="project-body">
+          <div>
+            <div class="project-kicker">03 &bull; Visual How-To Guides &amp; Conversion Clarity</div>
+            <h3>Step-by-Step Visual Onboarding &amp; Portal Guides</h3>
+            <p>
+              Plain-English, visually structured quick-start guides created to help everyday users complete multi-step digital tasks—originally developed for 300+ student housing residents and adapted here for consumer benefit workflows.
+            </p>
+            <ul class="case-details">
+              <li><strong>Friction Reduction:</strong> Replaced dense text instructions with numbered visual cards, bold action verbs, and high-contrast status callouts so users finish tasks on the first try.</li>
+              <li><strong>Repeatable Layout System:</strong> Standardized spacing, icon badges, and typographic hierarchy in Adobe InDesign and Canva so non-designers could update seasonal instructions quickly.</li>
+            </ul>
+          </div>
+          <div>
+            <div class="tags">
+              <span class="tag">Adobe InDesign</span>
+              <span class="tag">Canva Templates</span>
+              <span class="tag">Onboarding UX</span>
+              <span class="tag">Conversion Copy</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJECT 04: BRAND SYSTEM, TEMPLATES & PRESENTATION DECKS -->
+      <article class="project-card">
+        <div class="project-media">
+          <div class="brand-specimen">
+            <div class="specimen-row">
+              <div class="swatch" style="background:#5b3e96; color:#fff;">#5B3E96<br/>Primary</div>
+              <div class="swatch" style="background:#7c3aed; color:#fff;">#7C3AED<br/>Accent</div>
+              <div class="swatch" style="background:#a78bfa; color:#13101c;">#A78BFA<br/>Highlight</div>
+              <div class="swatch" style="background:#faf9fc; color:#13101c;">#FAF9FC<br/>Surface</div>
+            </div>
+            <div class="type-sample">
+              <div class="kicker">Brand Voice &amp; Typography System</div>
+              <div class="headline">Warm, High-Trust Visual Storytelling</div>
+              <div class="micro">Modular guidelines, color tokens, and reusable templates built so teams can ship cohesive collateral fast.</div>
+            </div>
+          </div>
+
+          <div class="deck-viewer" aria-label="Interactive Presentation Deck Sample">
+            <div class="slide-canvas" id="slideCanvas">
+              <div>
+                <span class="slide-pill" id="slidePill">Slide 01 / 03 &bull; Narrative Hook</span>
+                <h4 id="slideTitle">Putting Everyday Families First</h4>
+                <p id="slideBody">Clear, stigma-free visual cues turn complex payment steps into an effortless grocery checkout experience.</p>
+              </div>
+              <div class="slide-metric">
+                <span id="slideLeft">Audience: Consumer &amp; Retail Partners</span>
+                <span id="slideRight">System: Modular Deck Template</span>
+              </div>
+            </div>
+            <div class="deck-controls">
+              <div class="deck-dots">
+                <button class="deck-dot active" onclick="setSlide(0)" aria-label="Slide 1"></button>
+                <button class="deck-dot" onclick="setSlide(1)" aria-label="Slide 2"></button>
+                <button class="deck-dot" onclick="setSlide(2)" aria-label="Slide 3"></button>
+              </div>
+              <div class="deck-nav-btns">
+                <button class="deck-btn" onclick="prevSlide()">&larr; Prev</button>
+                <button class="deck-btn" onclick="nextSlide()">Next &rarr;</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="project-body">
+          <div>
+            <div class="project-kicker">04 &bull; Brand Guidelines, Templates &amp; Presentation Design</div>
+            <h3>Modular Brand Identity &amp; Presentation Deck System</h3>
+            <p>
+              End-to-end brand kit architecture and presentation templates built to keep marketing campaigns, partner decks, and event collateral unified across print and digital touchpoints.
+            </p>
+            <ul class="case-details">
+              <li><strong>Guidelines &amp; Reusable Templates:</strong> Defined color palettes, type scales, and plug-and-play slide layouts in Illustrator, InDesign, and Canva so teammates can build on-brand materials independently.</li>
+              <li><strong>Story-Driven Slide Design:</strong> Structured multi-slide narratives that translate dense operational metrics and product workflows into one clear takeaway per slide.</li>
+            </ul>
+          </div>
+          <div>
+            <div class="tags">
+              <span class="tag">Brand Guidelines</span>
+              <span class="tag">Presentation Design</span>
+              <span class="tag">Figma Systems</span>
+              <span class="tag">Adobe Photoshop</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJECT 05: LIVE WEB BUILDS & INTERACTIVE FRONT-END -->
+      <article class="project-card">
+        <div class="project-media">
+          <div class="brand-specimen" style="text-align:left;">
+            <div class="type-sample" style="border-left-color:#a78bfa;">
+              <div class="kicker">Live Deployed Web Applications</div>
+              <div class="headline">Responsive Front-End &amp; Custom Vector Branding</div>
+              <div class="micro">Built with semantic HTML5, CSS Flexbox/Grid, Canvas 2D, and vanilla JavaScript—tested across desktop and mobile viewports.</div>
+            </div>
+          </div>
+        </div>
+        <div class="project-body">
+          <div>
+            <div class="project-kicker">05 &bull; Interactive Web Design &amp; Custom Vector Branding</div>
+            <h3>Live Responsive Web Experiences &amp; Digital Storefronts</h3>
+            <p>
+              Two live, mobile-responsive web builds demonstrating custom vector emblem design, color psychology, dynamic filtering, and interactive UI states from concept to deployment.
+            </p>
+            <ul class="case-details">
+              <li><strong>Codename: BTS Storefront:</strong> Created a custom purple-wing emblem, editorial typography hierarchy, instant category filtering, and <code>localStorage</code> state persistence.</li>
+              <li><strong>Eeveelution-Dex Interactive Directory:</strong> Designed and coded an interactive visual catalog with clean card architecture, responsive grid breakpoints, and instant search/filter states.</li>
+            </ul>
+          </div>
+          <div>
+            <div class="tags">
+              <span class="tag">HTML5 / CSS3 / JS</span>
+              <span class="tag">Figma &amp; Prototyping</span>
+              <span class="tag">Vector Branding</span>
+              <span class="tag">Responsive Layout</span>
+            </div>
+            <div class="btn-row">
+              <a class="btn btn-primary" href="https://hexagani.github.io/Codename-BTS/" target="_blank" rel="noopener">Codename: BTS Live &rarr;</a>
+              <a class="btn btn-secondary" href="https://hexagani.github.io/Eeveelution-Dex/" target="_blank" rel="noopener">Eeveelution-Dex Live &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
   </main>
 
-  <!-- Slide-Over Order Bag Drawer -->
-  <aside id="bag-drawer" class="bag-drawer" aria-hidden="true" aria-label="Your Order Bag">
-    <div class="bag-drawer-inner">
-      <div class="bag-header">
-        <h3>Your Order Bag</h3>
-        <button id="close-bag-btn" class="close-btn" type="button" aria-label="Close Bag">&times;</button>
-      </div>
-      <div id="bag-items" class="bag-items"></div>
-      <div class="bag-footer">
-        <div class="bag-total-row">
-          <span>Estimated Total:</span>
-          <strong id="bag-total">$0.00</strong>
-        </div>
-        <button id="checkout-inquiry-btn" class="btn-primary full-width" type="button">
-          Send Order to Contact Tab &rarr;
-        </button>
-      </div>
-    </div>
-  </aside>
-
-  <footer class="site-footer">
+  <footer>
     <div class="container">
-      <p>&copy; 2026 <strong>Empowered</strong> by Krissy &bull; Designed by Codename:Chaotix</p>
+      <p>Erica Sanford &bull; Marketing, Brand &amp; Visual Designer &bull; <a href="mailto:esanford1412@gmail.com">esanford1412@gmail.com</a></p>
     </div>
   </footer>
 
-  <script src="app.js" defer></script>
+  <script>
+    const slides = [
+      {
+        pill: "Slide 01 / 03 • Narrative Hook",
+        title: "Putting Everyday Families First",
+        body: "Clear, stigma-free visual cues turn complex payment steps into an effortless grocery checkout experience.",
+        left: "Audience: Consumer & Retail Partners",
+        right: "System: Modular Deck Template"
+      },
+      {
+        pill: "Slide 02 / 03 • Dual-Audience Bridge",
+        title: "Warmth for Shoppers, Clarity for Retailers",
+        body: "Approaching consumer touchpoints with human illustration while keeping merchant ROI metrics crisp and scannable.",
+        left: "Focus: Brand Architecture",
+        right: "Format: Partner & Sales Pitch"
+      },
+      {
+        pill: "Slide 03 / 03 • Reusable System",
+        title: "Built So Every Team Can Ship Fast",
+        body: "Tokenized colors, locked type scales, and plug-and-play layouts empower non-designers to stay unmistakably on-brand.",
+        left: "Deliverable: Guidelines & Asset Kit",
+        right: "Tools: Illustrator, InDesign & Canva"
+      }
+    ];
+
+    let currentSlide = 0;
+
+    function renderSlide() {
+      const s = slides[currentSlide];
+      document.getElementById("slidePill").textContent = s.pill;
+      document.getElementById("slideTitle").textContent = s.title;
+      document.getElementById("slideBody").textContent = s.body;
+      document.getElementById("slideLeft").textContent = s.left;
+      document.getElementById("slideRight").textContent = s.right;
+      document.querySelectorAll(".deck-dot").forEach((dot, idx) => {
+        dot.classList.toggle("active", idx === currentSlide);
+      });
+    }
+
+    function setSlide(index) {
+      currentSlide = index;
+      renderSlide();
+    }
+
+    function nextSlide() {
+      currentSlide = (currentSlide + 1) % slides.length;
+      renderSlide();
+    }
+
+    function prevSlide() {
+      currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+      renderSlide();
+    }
+  </script>
+
 </body>
 </html>
