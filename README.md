@@ -1,27 +1,31 @@
-# Empowered# Empowered by Krissy 💜❤️
+# Empowered by Krissy 💜❤️
 
-**Live Site:** [https://hexagani.github.io/empowered/](https://hexagani.github.io/Empowered/)  
-**Designed & Built by:** Hex ([Codename:Chaotix](https://hexagani.github.io/))
+🔗 **Live Website:** [https://hexagani.github.io/empowered/](https://hexagani.github.io/empowered/)  
+🎨 **Designed & Built by:** Hex ([Codename:Chaotix](https://hexagani.github.io/))
 
-A mobile-first, interactive small-business storefront built for **Empowered**—bringing hair care, hand-poured candles, energy bracelets, and upcoming crystal drops under one unified brand experience.
-
----
-
-### The UX & Brand Challenge
-The client needed an umbrella brand identity capable of housing multiple product lines (**Hair, Candles, Bracelets, and Crystals**) without boxing the store into a single niche—especially while crystal necklaces were sold out and awaiting future restock investment. The aesthetic needed to blend bold **purple-to-red gradients** and **zebra-print accents** while keeping product descriptions, prices, and policies effortless to read on mobile devices.
-
-### Key Features & Design Decisions
-- **Multi-Tab Single-Page Navigation:** Accessible `role="tablist"` switching across **Shop**, **Crystals (Coming Soon)**, **About Us**, **Policies**, and **Contact** without page reloads.
-- **High-Contrast Visual Layering:** Uses custom inline SVG zebra-print ribbons and card trims paired with dark frosted-glass surfaces (`rgba(16, 8, 26, 0.91)`) so bold patterns never compete with text legibility.
-- **Animated Color-Shifting Brand Lockup:** Smooth GPU-accelerated `@keyframes` gradient animation cycling the **Empowered** wordmark across royal purple, magenta, and crimson.
-- **Interactive Order Bag & Auto-Filled Inquiry Flow:** Shoppers can filter items by category, add products to a slide-over `localStorage` order drawer, and transfer their itemized cart directly into the contact inquiry form in one tap.
-- **Crystal Restock VIP Waitlist:** Highlights core stones (*Rose Quartz, Amethyst, Citrine, Tiger's Eye*) with persistent `localStorage` waitlist signups to capture demand ahead of the next inventory drop.
+An interactive, mobile-first small-business storefront created for **Empowered**—bringing hair care, hand-poured candles, energy bracelets, and upcoming crystal drops together under one cohesive brand experience.
 
 ---
 
-### Project Structure
+### Project Overview
+**Empowered** was designed to unify multiple lifestyle and self-care product categories (**Hair, Candles, Bracelets, and Crystals**) into a single, easy-to-navigate storefront without boxing the brand into one niche—especially while crystal necklaces are sold out and awaiting future restock investment.
+
+Visit the live site at **[https://hexagani.github.io/empowered/](https://hexagani.github.io/empowered/)** to explore the interactive catalog, category filters, and order bag flow.
+
+---
+
+### Key Features & UX Decisions
+- **Multi-Tab Single-Page Navigation:** Accessible `role="tablist"` switching across **Shop**, **Crystals (Coming Soon)**, **About Us**, **Policies**, and **Contact** with zero page reloads.
+- **High-Contrast Visual Layering:** Pairs bold **purple-to-red gradients** and custom inline SVG **zebra-print** trims with dark frosted-glass surfaces (`rgba(16, 8, 26, 0.91)`) so product descriptions, prices, and store policies remain crisp and legible on mobile screens.
+- **Animated Brand Wordmark:** GPU-accelerated `@keyframes` gradient animation cycling the **Empowered** title smoothly across royal purple, magenta, and crimson.
+- **Interactive Order Bag & Inquiry Pre-Fill:** Shoppers can filter items by category, add products to a slide-over `localStorage` order drawer, and transfer their itemized order summary directly into the contact form in one tap.
+- **Crystal Restock VIP Waitlist:** Spotlights core stones (*Rose Quartz, Amethyst, Citrine, Tiger's Eye*) with persistent `localStorage` waitlist signups to capture customer demand before the next inventory drop.
+
+---
+
+### Repository Structure
 ```text
-├── index.html   # Semantic HTML5 layout, accessible tabs, and slide-over bag drawer
-├── style.css  # Mobile-first CSS Grid/Flexbox, purple-to-red theme, SVG zebra patterns
-├── app.js     # Safe DOM rendering (createElement/textContent), tab state, & localStorage bag
+├── index.html   # Semantic HTML5 layout, accessible tabs, and slide-over order bag
+├── style.css  # Mobile-first CSS Grid/Flexbox, purple-to-red theme, SVG zebra accents
+├── app.js     # Safe DOM creation (createElement/textContent), tab state, & localStorage bag
 └── images/    # Product photography folder
