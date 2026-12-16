@@ -1,6 +1,6 @@
 # Empowered by Krissy 💜❤️
 
-🔗 **Live Website:** [https://hexagani.github.io/empowered/](https://hexagani.github.io/empowered/)  
+🔗 **Live Website:** [https://hexagani.github.io/Empowered/](https://hexagani.github.io/Empowered/)  
 🎨 **Designed & Built by:** Hex ([Codename:Chaotix](https://hexagani.github.io/))
 
 An interactive, mobile-first small-business storefront created for **Empowered**—bringing hair care, hand-poured candles, energy bracelets, and upcoming crystal drops together under one cohesive brand experience.
@@ -10,7 +10,7 @@ An interactive, mobile-first small-business storefront created for **Empowered**
 ### Project Overview
 **Empowered** was designed to unify multiple lifestyle and self-care product categories (**Hair, Candles, Bracelets, and Crystals**) into a single, easy-to-navigate storefront without boxing the brand into one niche—especially while crystal necklaces are sold out and awaiting future restock investment.
 
-Visit the live site at **[https://hexagani.github.io/empowered/](https://hexagani.github.io/empowered/)** to explore the interactive catalog, category filters, and order bag flow.
+Visit the live site at **[https://hexagani.github.io/Empowered/](https://hexagani.github.io/Empowered/)** to explore the interactive catalog, category filters, and order bag flow.
 
 ---
 
